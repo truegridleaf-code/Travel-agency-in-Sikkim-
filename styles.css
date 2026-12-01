@@ -1,0 +1,55 @@
+/* Minimal companion rules for JS-toggled states alongside Tailwind CSS */
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid #e5a11a;
+  outline-offset: 2px;
+}
+
+.filter-pill {
+  background: #ffffff;
+  color: #334155;
+}
+.filter-pill:hover {
+  border-color: #146c52;
+  color: #0b3b2e;
+}
+.filter-pill.active {
+  background: #0f523e;
+  color: #ffffff;
+  border-color: #0f523e;
+}
+
+.season-tab {
+  color: #334155;
+}
+.season-tab.active {
+  background: #0f523e;
+  color: #ffffff;
+}
+
+.tier-btn {
+  padding: 0.55rem 0.95rem;
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.tier-btn.active {
+  border-color: #0f523e;
+  background: #f2f9f6;
+  color: #0b3b2e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
